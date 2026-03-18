@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Drip Check AI</string>
+    <string name="url">http://192.168.11.100:3000</string>
+</resources>
